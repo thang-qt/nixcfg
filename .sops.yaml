@@ -4,7 +4,6 @@ keys:
   # Dedicated native age identities, one per NixOS host.
   - &pathway age1k36we9d4jnxmrx2nurv0349rdht5gtcp24zffl3yvw06gns2a96s9tx3fx
   - &nebula age1v8ewnvuy9dyugqnm22lv956506rz2uw0sfjjn4sg82w3zwucqdjqsw4ckx
-  - &petri age1ktcr9jjrf24w7s2ups6fy5wx0mg08v660qdkfvyu6f9w00vyyv6spycprf
 
 creation_rules:
   - path_regex: ^secrets/pathway/[^/]+\.(yaml|json)$
@@ -18,9 +17,3 @@ creation_rules:
       - age:
           - *thang
           - *nebula
-
-  - path_regex: ^secrets/petri/[^/]+\.(yaml|json)$
-    key_groups:
-      - age:
-          - *thang
-          - *petri

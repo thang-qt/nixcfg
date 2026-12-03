@@ -154,12 +154,6 @@
           auto-cpufreq.nixosModules.default
         ];
       };
-      petri = nixpkgs.lib.nixosSystem {
-        specialArgs = {inherit inputs;};
-        modules = [
-          ./nixos/petri/configuration.nix
-        ];
-      };
     };
 
     homeConfigurations = {
@@ -175,13 +169,6 @@
         extraSpecialArgs = {inherit inputs;};
         modules = [
           ./home/thang/pathway/home.nix
-        ];
-      };
-      "thang@petri" = home-manager.lib.homeManagerConfiguration {
-        pkgs = nixpkgs.legacyPackages.aarch64-linux;
-        extraSpecialArgs = {inherit inputs;};
-        modules = [
-          ./home/thang/petri/home.nix
         ];
       };
     };

@@ -10,7 +10,6 @@ Nix flake and pinned to NixOS 26.05.
 - **pathway — x86_64-linux:** personal laptop and primary workstation.
 - **nebula — aarch64-linux:** main always-on server for self-hosting and general
   services.
-- **petri — aarch64-linux:** on-demand research host; it may be powered off.
 
 Keep host-specific behavior under the matching host directory and reusable
 behavior in shared modules.
@@ -27,7 +26,7 @@ behavior in shared modules.
 - `secrets/<host>/` — host-scoped SOPS ciphertext.
 - `.agents/skills/` — project-specific agent workflows.
 
-NixOS outputs are `nixosConfigurations.{pathway,nebula,petri}`. Matching Home
+NixOS outputs are `nixosConfigurations.{pathway,nebula}`. Matching Home
 Manager outputs are `homeConfigurations."thang@<host>"`.
 
 ## Working in the repository
@@ -96,7 +95,7 @@ Build Pathway locally:
 nh os build . --hostname pathway
 ```
 
-Use Nebula or Petri as its own aarch64 build host:
+Use Nebula as its own aarch64 build host:
 
 ```console
 host=nebula
