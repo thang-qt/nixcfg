@@ -45,6 +45,8 @@
     gh
     unstable.awscli2
     unstable.codex
+    unstable.chatgpt
+    unstable.mistral-vibe
     unstable.docker-sbx
     unstable.pi-coding-agent
     unstable.antigravity-cli
