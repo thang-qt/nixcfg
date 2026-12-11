@@ -223,17 +223,17 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1794823426,
-        "narHash": "sha256-YYMSv9sxW/wMJSmmTIMliiwvvKU7t44zGW808+qwf4o=",
+        "lastModified": 1796829137,
+        "narHash": "sha256-g9Elg0ULFKHuHaPIGTneyNAWGbmoPHgDrmPtw6nqPEY=",
         "owner": "thang-qt",
         "repo": "Kairos",
-        "rev": "109be4fe8f4d8a3b7eb83e87f13bb01f2671ce17",
+        "rev": "96081e9aae2a66c5b9b97c73c5af8edb7577c384",
         "type": "github"
       },
       "original": {
         "owner": "thang-qt",
         "repo": "Kairos",
-        "rev": "109be4fe8f4d8a3b7eb83e87f13bb01f2671ce17",
+        "rev": "96081e9aae2a66c5b9b97c73c5af8edb7577c384",
         "type": "github"
       }
     },

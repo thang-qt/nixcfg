@@ -22,7 +22,7 @@
       url = "github:AdnanHodzic/auto-cpufreq";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    kairos.url = "github:thang-qt/Kairos/109be4fe8f4d8a3b7eb83e87f13bb01f2671ce17";
+    kairos.url = "github:thang-qt/Kairos/96081e9aae2a66c5b9b97c73c5af8edb7577c384";
     threadline.url = "github:thang-qt/ThreadLine/cf353217d9220976d3f48e23e9fa0ad3ba5e0bc0";
     threadline.inputs.nixpkgs.follows = "nixpkgs";
     hermes-agent.url = "github:NousResearch/hermes-agent";
