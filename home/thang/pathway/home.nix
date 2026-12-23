@@ -35,7 +35,6 @@
   home.packages = with pkgs; [
     alacritty
     kairos-desktop
-    sesame-link
     unstable.t3code
     python3
     prismlauncher-offline
