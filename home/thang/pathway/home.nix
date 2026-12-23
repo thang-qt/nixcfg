@@ -40,15 +40,11 @@
     prismlauncher-offline
     unstable.sgdboop
     thunderbird
-    vacuum-tube
     gh
-    unstable.awscli2
     unstable.codex
     unstable.chatgpt
     unstable.mistral-vibe
-    unstable.docker-sbx
     unstable.pi-coding-agent
-    unstable.antigravity-cli
     inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.helium
     qbittorrent
     cider
@@ -56,7 +52,6 @@
     vscode
     koreader
     drawy
-    wl-clipboard
   ];
 
   xdg.dataFile."applications/org.kairos.Kairos.desktop".source = "${pkgs.kairos-desktop}/share/applications/org.kairos.Kairos.desktop";
@@ -78,18 +73,6 @@
     enable = true;
     enableDefaultConfig = false;
     settings = {
-      "sbx_cloud" = {
-        HostName = "sbx_gateway";
-        HostKeyAlias = "sbx_gateway";
-        IdentityAgent = "~/.ssh/sandboxes/%r/agent.sock";
-        IdentityFile = "~/.ssh/sandboxes/%r/%r";
-        CertificateFile = "~/.ssh/sandboxes/%r/%r-cert.pub";
-        UserKnownHostsFile = "~/.ssh/sandboxes/known_hosts";
-        ProxyCommand = "${pkgs.unstable.docker-sbx}/bin/sbx --cloud ssh-connect '%r' %h %p";
-        IdentitiesOnly = false;
-        ControlMaster = "no";
-        ControlPath = "none";
-      };
       "*" = {
         IdentityAgent = "~/.1password/agent.sock";
       };
