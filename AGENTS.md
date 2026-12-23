@@ -3,7 +3,7 @@
 ## Repository
 
 This is a personal NixOS and Home Manager configuration repository built as a
-Nix flake and pinned to NixOS 26.05.
+Nix flake and pinned to NixOS 26.11.
 
 ### Hosts
 

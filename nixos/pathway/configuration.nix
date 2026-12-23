@@ -25,7 +25,6 @@
     theme = "bgrt";
   };
   boot.consoleLogLevel = 3;
-  boot.initrd.verbose = false;
   boot.kernelParams = ["quiet"];
 
   boot.initrd.luks.devices."luks-f37aceda-6d5d-4c90-9baa-eb64220a6042".device = "/dev/disk/by-uuid/f37aceda-6d5d-4c90-9baa-eb64220a6042";

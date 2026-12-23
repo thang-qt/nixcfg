@@ -1,6 +1,7 @@
 {
   config,
   lib,
+  modulesPath,
   pkgs,
   ...
 }: let
@@ -25,6 +26,9 @@
     };
   };
 in {
+  # Preserve the local Pi extension options when Home Manager supplies its own module.
+  disabledModules = ["${modulesPath}/programs/pi-coding-agent.nix"];
+
   options.programs.pi-coding-agent = {
     enable = lib.mkEnableOption "Pi coding agent";
 
